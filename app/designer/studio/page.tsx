@@ -123,6 +123,9 @@ export default function StudioPage() {
         Lihat karyamu di produk, di foto asli, atau dipakai model sungguhan. Ukuran cetak diatur dalam sentimeter
         sesuai area cetak sebenarnya.
       </p>
+      <Link href="/editor/kaos" className="btn-primary mt-4">
+        Coba editor kaos — geser &amp; ubah ukuran
+      </Link>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[360px_1fr]">
         {/* controls */}
